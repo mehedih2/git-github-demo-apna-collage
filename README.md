@@ -1,3 +1,3 @@
 # git-github-demo-apna-collage
 <br>
-author - Mehedi Hasan
+author - Mehedi (Hasan)
